@@ -1,0 +1,378 @@
+{
+  "ui_ir_version": "0.1.0",
+  "kind": "screen",
+  "id": "scr_landing",
+  "name": "Landing",
+  "preview": {
+    "width": 1200,
+    "height": 2400
+  },
+  "root": {
+    "type": "element",
+    "id": "root",
+    "tag": "div",
+    "style": {
+      "display": {
+        "$raw": "flex"
+      },
+      "flex-direction": {
+        "$raw": "column"
+      },
+      "gap": {
+        "$token": "sp-8"
+      },
+      "background": {
+        "$token": "bg"
+      },
+      "color": {
+        "$token": "content"
+      },
+      "padding-top": {
+        "$token": "sp-8"
+      },
+      "padding-bottom": {
+        "$token": "sp-8"
+      },
+      "padding-left": {
+        "$token": "sp-6"
+      },
+      "padding-right": {
+        "$token": "sp-6"
+      }
+    },
+    "children": [
+      {
+        "type": "element",
+        "id": "hero",
+        "tag": "div",
+        "style": {
+          "display": {
+            "$raw": "flex"
+          },
+          "flex-direction": {
+            "$raw": "column"
+          },
+          "gap": {
+            "$token": "sp-5"
+          },
+          "padding-top": {
+            "$token": "sp-8"
+          },
+          "padding-bottom": {
+            "$token": "sp-8"
+          }
+        },
+        "children": [
+          {
+            "type": "instance",
+            "id": "hero-h",
+            "componentId": "cmp_heading",
+            "version": "1.0.0",
+            "props": {
+              "text": "Profesionales cerca, en minutos"
+            },
+            "overrides": {}
+          },
+          {
+            "type": "instance",
+            "id": "hero-b",
+            "componentId": "cmp_body",
+            "version": "1.0.0",
+            "props": {
+              "text": "Encontrá al indicado y reservá sin llamadas ni esperas."
+            },
+            "overrides": {}
+          },
+          {
+            "type": "element",
+            "id": "hero-cta",
+            "tag": "div",
+            "style": {
+              "display": {
+                "$raw": "flex"
+              },
+              "gap": {
+                "$token": "sp-4"
+              }
+            },
+            "children": [
+              {
+                "type": "instance",
+                "id": "hero-btn",
+                "componentId": "cmp_button",
+                "version": "1.0.0",
+                "props": {
+                  "label": "Empezar ahora",
+                  "variant": "primary"
+                },
+                "overrides": {}
+              },
+              {
+                "type": "instance",
+                "id": "hero-chip",
+                "componentId": "cmp_chip",
+                "version": "1.0.0",
+                "props": {
+                  "label": "Gratis los primeros 30 días"
+                },
+                "overrides": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "element",
+        "id": "features",
+        "tag": "div",
+        "style": {
+          "display": {
+            "$raw": "flex"
+          },
+          "flex-direction": {
+            "$raw": "column"
+          },
+          "gap": {
+            "$token": "sp-5"
+          }
+        },
+        "children": [
+          {
+            "type": "instance",
+            "id": "features-title",
+            "componentId": "cmp_subheading",
+            "version": "1.0.0",
+            "props": {
+              "text": "Todo lo que necesitás"
+            },
+            "overrides": {}
+          },
+          {
+            "type": "element",
+            "id": "features-row",
+            "tag": "div",
+            "style": {
+              "display": {
+                "$raw": "flex"
+              },
+              "gap": {
+                "$token": "sp-5"
+              }
+            },
+            "children": [
+              {
+                "type": "instance",
+                "id": "f1",
+                "componentId": "cmp_category_tile",
+                "version": "1.0.0",
+                "props": {
+                  "label": "Plomería",
+                  "icon": "ti ti-droplet"
+                },
+                "overrides": {}
+              },
+              {
+                "type": "instance",
+                "id": "f2",
+                "componentId": "cmp_category_tile",
+                "version": "1.0.0",
+                "props": {
+                  "label": "Electricidad",
+                  "icon": "ti ti-bolt"
+                },
+                "overrides": {}
+              },
+              {
+                "type": "instance",
+                "id": "f3",
+                "componentId": "cmp_category_tile",
+                "version": "1.0.0",
+                "props": {
+                  "label": "Pintura",
+                  "icon": "ti ti-brush"
+                },
+                "overrides": {}
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "element",
+        "id": "pricing",
+        "tag": "div",
+        "style": {
+          "display": {
+            "$raw": "flex"
+          },
+          "gap": {
+            "$token": "sp-5"
+          }
+        },
+        "children": [
+          {
+            "type": "instance",
+            "id": "p1",
+            "componentId": "cmp_stat_tile",
+            "version": "1.0.0",
+            "props": {
+              "value": "4.9",
+              "label": "Calificación media"
+            },
+            "overrides": {}
+          },
+          {
+            "type": "instance",
+            "id": "p2",
+            "componentId": "cmp_stat_tile",
+            "version": "1.0.0",
+            "props": {
+              "value": "8k+",
+              "label": "Profesionales"
+            },
+            "overrides": {}
+          },
+          {
+            "type": "instance",
+            "id": "p3",
+            "componentId": "cmp_stat_tile",
+            "version": "1.0.0",
+            "props": {
+              "value": "15min",
+              "label": "Respuesta media"
+            },
+            "overrides": {}
+          }
+        ]
+      },
+      {
+        "type": "element",
+        "id": "testimonials",
+        "tag": "div",
+        "style": {
+          "display": {
+            "$raw": "flex"
+          },
+          "flex-direction": {
+            "$raw": "column"
+          },
+          "gap": {
+            "$token": "sp-4"
+          }
+        },
+        "children": [
+          {
+            "type": "instance",
+            "id": "t-title",
+            "componentId": "cmp_subheading",
+            "version": "1.0.0",
+            "props": {
+              "text": "Lo que dicen"
+            },
+            "overrides": {}
+          },
+          {
+            "type": "element",
+            "id": "t-row",
+            "tag": "div",
+            "style": {
+              "display": {
+                "$raw": "flex"
+              },
+              "gap": {
+                "$token": "sp-4"
+              }
+            },
+            "children": [
+              {
+                "type": "instance",
+                "id": "t-ava",
+                "componentId": "cmp_avatar",
+                "version": "1.0.0",
+                "props": {
+                  "src": "",
+                  "alt": "Camila"
+                },
+                "overrides": {}
+              },
+              {
+                "type": "element",
+                "id": "t-body",
+                "tag": "div",
+                "style": {
+                  "display": {
+                    "$raw": "flex"
+                  },
+                  "flex-direction": {
+                    "$raw": "column"
+                  },
+                  "gap": {
+                    "$token": "sp-1"
+                  }
+                },
+                "children": [
+                  {
+                    "type": "instance",
+                    "id": "t-cell",
+                    "componentId": "cmp_list_cell",
+                    "version": "1.0.0",
+                    "props": {
+                      "title": "Camila D.",
+                      "subtitle": "Reservó una electricista"
+                    },
+                    "overrides": {}
+                  },
+                  {
+                    "type": "instance",
+                    "id": "t-rating",
+                    "componentId": "cmp_rating",
+                    "version": "1.0.0",
+                    "props": {
+                      "value": "5.0"
+                    },
+                    "overrides": {}
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "element",
+        "id": "footer",
+        "tag": "div",
+        "style": {
+          "display": {
+            "$raw": "flex"
+          },
+          "gap": {
+            "$token": "sp-4"
+          }
+        },
+        "children": [
+          {
+            "type": "instance",
+            "id": "foot-cap",
+            "componentId": "cmp_caption",
+            "version": "1.0.0",
+            "props": {
+              "text": "© 2026 NuncaTeFalla"
+            },
+            "overrides": {}
+          },
+          {
+            "type": "instance",
+            "id": "foot-badge",
+            "componentId": "cmp_badge",
+            "version": "1.0.0",
+            "props": {
+              "label": "Beta"
+            },
+            "overrides": {}
+          }
+        ]
+      }
+    ]
+  }
+}
